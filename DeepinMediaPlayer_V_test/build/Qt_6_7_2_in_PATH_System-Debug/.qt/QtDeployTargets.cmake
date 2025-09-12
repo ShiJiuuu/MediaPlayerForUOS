@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_DeepinMediaPlayer_V_test_FILE /media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/DeepinMediaPlayer_V_test)
+set(__QT_DEPLOY_TARGET_DeepinMediaPlayer_V_test_TYPE EXECUTABLE)

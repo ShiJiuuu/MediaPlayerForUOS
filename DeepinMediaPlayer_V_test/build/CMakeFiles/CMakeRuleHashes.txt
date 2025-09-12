@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+46afe166af0d06127d2122775bc3810f CMakeFiles/DeepinMediaPlayer_V_test_autogen
+df1b93d621b6b704736fe349aabac8ce DeepinMediaPlayer_V_test_autogen/EWIEGA46WW/qrc_qss.cpp

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=emoplayer
+Comment=EmoPlayer
+Exec=/usr/local/bin/emoplayer
+Icon=/usr/local/share/emoplayer.jpeg
+Terminal=false
+Categories=Development

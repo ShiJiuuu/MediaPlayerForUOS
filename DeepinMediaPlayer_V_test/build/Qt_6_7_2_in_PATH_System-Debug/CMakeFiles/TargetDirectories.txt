@@ -1,0 +1,9 @@
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/DeepinMediaPlayer_V_test.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/edit_cache.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/rebuild_cache.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/list_install_components.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/install.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/install/local.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/install/strip.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/DeepinMediaPlayer_V_test_autogen_timestamp_deps.dir
+/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/DeepinMediaPlayer_V_test_autogen.dir

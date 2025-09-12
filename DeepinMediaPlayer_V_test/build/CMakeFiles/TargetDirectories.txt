@@ -1,0 +1,8 @@
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/DeepinMediaPlayer_V_test.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/edit_cache.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/rebuild_cache.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/list_install_components.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/install.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/install/local.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/install/strip.dir
+/home/pjc/DeepinMediaPlayer_V_test/build/CMakeFiles/DeepinMediaPlayer_V_test_autogen.dir

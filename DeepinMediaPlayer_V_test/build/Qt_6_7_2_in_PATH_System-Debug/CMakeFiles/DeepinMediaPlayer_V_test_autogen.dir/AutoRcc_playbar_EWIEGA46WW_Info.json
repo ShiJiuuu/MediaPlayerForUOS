@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/DeepinMediaPlayer_V_test_autogen",
+	"CMAKE_BINARY_DIR" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test",
+	"CMAKE_SOURCE_DIR" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/DeepinMediaPlayer_V_test_autogen/include",
+	"INPUTS" : [],
+	"LOCK_FILE" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/DeepinMediaPlayer_V_test_autogen.dir/AutoRcc_playbar_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "playbar" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_playbar.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/build/Qt_6_7_2_in_PATH_System-Debug/CMakeFiles/DeepinMediaPlayer_V_test_autogen.dir/AutoRcc_playbar_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/media/root/udisk_tmp/kurumin/Qt/QtProjects/DeepinMediaPlayer_V_test/playbar.qrc",
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}
