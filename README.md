@@ -35,6 +35,7 @@ DeepinMediaPlayer是一个功能丰富的多媒体播放器，具有以下核心
 - 情感分析界面
 
 ## 📁 项目结构
+```Plaintext
 MediaPlayerForUOS/
 ├── DeepinMediaPlayer_V_test/      # 主播放器项目
 │   ├── CMakeLists.txt            # CMake构建配置
@@ -55,6 +56,7 @@ MediaPlayerForUOS/
 ├── 项目概要介绍.pdf
 ├── 项目详细方案.pdf
 └── 项目简介PPT.pptx
+```
 
 ## 🛠️ 技术栈
 
