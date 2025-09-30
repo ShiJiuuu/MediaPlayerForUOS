@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../Resource/Image/DefaultIcon.jpg</file>
+        <file>../Resource/Image/shiliu.jpg</file>
+    </qresource>
+</RCC>
