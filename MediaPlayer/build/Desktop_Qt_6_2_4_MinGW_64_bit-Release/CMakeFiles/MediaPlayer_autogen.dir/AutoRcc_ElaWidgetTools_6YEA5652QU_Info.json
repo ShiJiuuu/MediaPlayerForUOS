@@ -1,0 +1,29 @@
+{
+	"BUILD_DIR" : "D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/MediaPlayer_autogen",
+	"CMAKE_BINARY_DIR" : "D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/zc/QtCode/MediaPlayer",
+	"CMAKE_SOURCE_DIR" : "D:/zc/QtCode/MediaPlayer",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/MediaPlayer_autogen/include",
+	"INPUTS" : 
+	[
+		"D:/zc/QtCode/MediaPlayer/include/Font/ElaAwesome.ttf",
+		"D:/zc/QtCode/MediaPlayer/include/Image/Moon.jpg",
+		"D:/zc/QtCode/MediaPlayer/include/Image/MicaBase.png",
+		"D:/zc/QtCode/MediaPlayer/include/Image/noise.png",
+		"D:/zc/QtCode/MediaPlayer/include/Image/Cirno.jpg"
+	],
+	"LOCK_FILE" : "D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/MediaPlayer_autogen.dir/AutoRcc_ElaWidgetTools_6YEA5652QU_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "ElaWidgetTools" ],
+	"OUTPUT_CHECKSUM" : "6YEA5652QU",
+	"OUTPUT_NAME" : "qrc_ElaWidgetTools.cpp",
+	"RCC_EXECUTABLE" : "D:/Qt/6.2.4/mingw_64/./bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/MediaPlayer_autogen.dir/AutoRcc_ElaWidgetTools_6YEA5652QU_Used.txt",
+	"SOURCE" : "D:/zc/QtCode/MediaPlayer/include/ElaWidgetTools.qrc",
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

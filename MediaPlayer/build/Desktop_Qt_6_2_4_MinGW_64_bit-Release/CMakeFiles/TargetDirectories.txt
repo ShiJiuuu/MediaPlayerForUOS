@@ -1,0 +1,9 @@
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/MediaPlayer.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/edit_cache.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/rebuild_cache.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/list_install_components.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/install.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/install/local.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/install/strip.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/MediaPlayer_autogen_timestamp_deps.dir
+D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/CMakeFiles/MediaPlayer_autogen.dir

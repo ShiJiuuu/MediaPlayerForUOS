@@ -1,0 +1,20 @@
+# ninja log v6
+15	1563	7809016653249192	MediaPlayer_autogen/timestamp	6c45e88775da6120
+15	1563	7809016653249192	MediaPlayer_autogen/mocs_compilation.cpp	6c45e88775da6120
+15	1563	7809016653249192	D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/MediaPlayer_autogen/timestamp	6c45e88775da6120
+15	1563	7809016653249192	D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/MediaPlayer_autogen/mocs_compilation.cpp	6c45e88775da6120
+1576	1761	7809016655896002	MediaPlayer_autogen/6YEA5652QU/qrc_Res.cpp	5788ba44361aa8de
+1576	1761	7809016655896002	D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/MediaPlayer_autogen/6YEA5652QU/qrc_Res.cpp	5788ba44361aa8de
+1569	1864	7809016657363785	MediaPlayer_autogen/6YEA5652QU/qrc_ElaWidgetTools.cpp	48643bcd6b23d91a
+1569	1864	7809016657363785	D:/zc/QtCode/MediaPlayer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Release/MediaPlayer_autogen/6YEA5652QU/qrc_ElaWidgetTools.cpp	48643bcd6b23d91a
+1988	2185	7809016658837004	CMakeFiles/MediaPlayer.dir/MediaPlayer_autogen/6YEA5652QU/qrc_Res.cpp.obj	764d1da8d124f852
+1964	4606	7809016658533848	CMakeFiles/MediaPlayer.dir/ColorCircleWidget.cpp.obj	9a90c427e8727
+1881	4907	7809016657701258	CMakeFiles/MediaPlayer.dir/main.cpp.obj	6522d81d9a902c2e
+1949	4908	7809016658443207	CMakeFiles/MediaPlayer.dir/ExitConfirmDialog.cpp.obj	9d9a9023e693857c
+1905	4976	7809016657997264	CMakeFiles/MediaPlayer.dir/T_Home.cpp.obj	2a73c51ef0287355
+1927	4978	7809016658244142	CMakeFiles/MediaPlayer.dir/T_BottomWidget.cpp.obj	bdd70a5dec012fe1
+1864	4980	7809016657601183	CMakeFiles/MediaPlayer.dir/MediaPlayer_autogen/mocs_compilation.cpp.obj	ccaab783e4522714
+1893	5135	7809016657861414	CMakeFiles/MediaPlayer.dir/mainwindow.cpp.obj	7b075ea4c29be5d7
+1916	5422	7809016658101766	CMakeFiles/MediaPlayer.dir/T_TableViewModel.cpp.obj	cd003201c3055ea8
+1975	7818	7809016658705756	CMakeFiles/MediaPlayer.dir/MediaPlayer_autogen/6YEA5652QU/qrc_ElaWidgetTools.cpp.obj	9782421a56b81c55
+7818	8263	7809016717143313	MediaPlayer.exe	650fd761cf4e6300
